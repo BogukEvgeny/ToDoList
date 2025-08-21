@@ -1,0 +1,43 @@
+.InputTask {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 60px 70px;
+  margin-bottom: 15px;
+  border: 1px solid;
+  border-radius: 5px;
+  padding-right: 0px;
+  color: rgb(0, 0, 0);
+
+  &Label{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    padding: 12px 15px;
+    cursor: pointer;
+  }
+
+  &Title {
+    padding: 5px;
+    line-height: 1.2;
+    font-size: 25px;
+  }
+
+  &EditTitle{
+    border: none;
+    background: none;
+    font-size: 1em;
+  }
+
+  &Edit, &Remove {
+    display: block;
+    border: none;
+    background: none no-repeat center center;
+    cursor: pointer;
+    padding: 0;
+    transition: opacity 0.3s;
+
+    &:hover {
+      opacity: 0.5;
+    }
+  }
+}

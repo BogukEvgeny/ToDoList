@@ -1,0 +1,18 @@
+.InputPlus {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 60px;
+  margin-bottom: 15px;
+
+  &Text {
+    & .MuiOutlinedInput-root {
+      border-radius: 15px 0 0 15px;
+      border: 1px solid #ff0303;
+      border-right: none;
+      font-size: 20px;
+    }
+    & .MuiInputLabel-root {
+      color: #ff0303;
+    }
+  }
+}
