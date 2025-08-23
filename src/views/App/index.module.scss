@@ -1,0 +1,54 @@
+.loadingMessage {
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 50px;
+  border: 2px none white;
+  background-image: linear-gradient(90deg, #3F72AF, #58c04e);
+  background-size: 200% 100%;
+  border-radius: 5px;
+  animation: gradient 0.7s ease-in-out infinite;
+}
+
+@keyframes gradient {
+  0%  { background-position: 0%;}
+  100%{ background-position: 100%;}
+}
+
+
+.article {
+  background-color: white;
+  min-width: 60vw;
+  border-radius: 15px;
+  padding: 20px 55px 30px;
+
+  &Title {
+    font-size: 40px;
+    margin-bottom: 0.3em;
+    text-align: center;
+  }
+
+  &Text {
+    text-align: center;
+    font-size: 30px;
+  }
+}
+
+.errorMessage {
+  color: white;
+  font-size: 30px;
+  text-align: center;
+  justify-content: center;
+}
+
+.retryButton {
+  border: 2px solid white;
+  background-color: rgb(139, 9, 9);
+  font-size: 30px;
+  margin-top: 20px;
+  border-radius: 7px;
+  color: white;
+  padding: 5px;
+}

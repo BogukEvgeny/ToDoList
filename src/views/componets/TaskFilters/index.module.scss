@@ -1,0 +1,75 @@
+.taskFilters {
+  display: flex;
+  justify-content: center;
+  margin: 16px 0;
+  
+  .filterButton {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 90px;
+    transition: all 0.2s ease;
+    
+    &:hover {
+      transform: translateY(-1px);
+    }
+
+    &[data-filter="all"] {
+      &.Mui-contained {
+        background-color: #2196f3;
+        &:hover {
+          background-color: #1976d2;
+        }
+      }
+      &.MuiButton-outlined {
+        color: #2196f3;
+        border-color: #2196f3;
+        &:hover {
+          background-color: #f3f9ff;
+        }
+      }
+    }
+
+    &[data-filter="active"] {
+      &.Mui-contained {
+        background-color: #ff9800;
+        &:hover {
+          background-color: #f57c00;
+        }
+      }
+      &.MuiButton-outlined {
+        color: #ff9800;
+        border-color: #ff9800;
+        &:hover {
+          background-color: #fff8f0;
+        }
+      }
+    }
+
+    &[data-filter="completed"] {
+      &.Mui-contained {
+        background-color: #4caf50;
+        &:hover {
+          background-color: #388e3c;
+        }
+      }
+      &.MuiButton-outlined {
+        color: #4caf50;
+        border-color: #4caf50;
+        &:hover {
+          background-color: #f1f8e9;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .taskFilters {
+    .filterButton {
+      min-width: 70px;
+      font-size: 0.875rem;
+      padding: 6px 12px;
+    }
+  }
+}
